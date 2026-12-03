@@ -1,7 +1,6 @@
 .angular
 .git
 .github
-.husky
 .vscode
 ansible
 docs
